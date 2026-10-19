@@ -19,5 +19,18 @@ Since we are 4 members, everyone will focus on different areas to make the work 
 * Kartik Sonawane (Visual & UI Designer) : Works on the look and feel of the design (colors, fonts, glass-morphism, components).
 * Team Lead Aman Bhatnagar : Coordinates everyone's work, manages the Figma workspace, and ensures we complete the project before the deadlines (Mid and Final Reviews).
 
+WEEK SECOND TASK
+OmniSpace: Spatial AR OS - Week 2 Task Distribution
+Translate our research and user flows into rough low-fidelity wireframes (sketches/basic boxes on Figma) and prepare for the upcoming Mid Review.
+Member-wise Tasks:
+ * Member 1 (UX Researcher): Will take the user flows and research from Week 1 and start drafting the structural layout for the main spatial dashboard and app launcher screens.
+ * Member 2 (Information Architect): Will design the low-fidelity wireframes for multitasking floating windows, settings panels, and navigation menus in Figma.
+ * Member 3 (Visual Designer): Will create foundational wireframe elements and component placeholders (such as floating cards, depth-based buttons, and sliders) to be used across screens.
+ * Aman (Team Lead): Will review all wireframes created by the team, ensure consistency, compile progress for the Mid Review (scheduled between Oct 20–27), and manage overall team coordination.
+Important Guidelines for Week 2:
+ * Tool Usage: All wireframes must be created directly in our shared Figma workspace.
+ * Review Prep: Keep everything organized because our Mid Review is approaching (Oct 20–27), which carries 35 marks towards our monthly evaluation.
+ * Communication: Remember to respond to team updates within 24 hours as per company policy.
+
 Aman Bhatnagar
 Team Leader

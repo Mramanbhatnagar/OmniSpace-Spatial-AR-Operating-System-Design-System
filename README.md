@@ -34,3 +34,4 @@ Important Guidelines for Week 2:
 
 Aman Bhatnagar
 Team Leader
+<img width="1015" height="723" alt="Screenshot 2026-10-19 175200" src="https://github.com/user-attachments/assets/f13b087e-928d-4c9a-8e0e-f130b075b5c1" />

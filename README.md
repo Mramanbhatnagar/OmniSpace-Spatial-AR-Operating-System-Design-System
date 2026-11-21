@@ -1,7 +1,7 @@
+<img width="1376" height="768" alt="Gemini_Generated_Image_cv0ia7cv0ia7cv0i" src="https://github.com/user-attachments/assets/1942d187-df44-4e34-9cae-c54ec2fa6c64" />
 # OmniSpace-Spatial-AR-Operating-System-Design-System
 OmniSpace is a unified spatial AR operating system design system. It provides a comprehensive library of modular, scalable 3D user interface components and cross-platform paradigms built to standardize natural, hands-free navigation across immersive physical and virtual environments.
 OmniSpace: Spatial AR OS - Team Understanding Roadmap
-
 1. To building :- (Project Overview)
 We are designing a futuristic Spatial Augmented Reality (AR) Operating System design system and user interface. Similar to Apple VisionOS or mixed-reality glasses where digital floating windows, 3D elements, apps, and hand gestures appear in a physical room, we need to create a complete visual experience on Figma.
 

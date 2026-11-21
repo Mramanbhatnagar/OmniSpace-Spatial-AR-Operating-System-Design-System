@@ -35,8 +35,9 @@ Important Guidelines for Week 2:
 Aman Bhatnagar
 Team Leader
 ## OS DESKTOP 
-<img width="1015" height="723" alt="Screenshot 2026-10-19 175200" src="https://github.com/user-attachments/assets/f13b087e-928d-4c9a-8e0e-f130b075b5c1" />
+<img width="1376" height="768" alt="Gemini_Generated_Image_ou6ne2ou6ne2ou6n" src="https://github.com/user-attachments/assets/bddaf86e-2e2a-4e73-ad9d-8e85c7cf9c56" />
 
 ## MULTI-TASKING WORKSPACE
-<img width="987" height="735" alt="Screenshot 2026-10-19 175322" src="https://github.com/user-attachments/assets/d1bc36eb-93d4-4e3f-88bb-0c23591ef967" />
+<img width="1376" height="768" alt="Gemini_Generated_Image_dll96cdll96cdll9" src="https://github.com/user-attachments/assets/7aeae101-2fb7-441f-b883-a59525d2dfda" />
+
 
